@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a1633">
+<title>Cartão virtual · Martins &amp; Pamplona</title>
+<link rel="icon" type="image/png" href="img/monograma.png">
+<link rel="stylesheet" href="css/cartao.css">
+</head>
+<body data-card="meire-pamplona">
+<main class="stage">
+  <div class="flip" id="flip" role="button" tabindex="0" aria-pressed="false" aria-label="Cartão de visitas. Toque para virar e ver o verso">
+    <div class="flip__in">
+      <article class="face front" id="front" aria-label="Frente do cartão"></article>
+      <article class="face back" id="back" aria-label="Verso do cartão"></article>
+    </div>
+  </div>
+  <p class="tip" id="tip">Toque no cartão para virar</p>
+  <section class="card">
+    <p class="area" id="cArea"></p>
+    <p class="frase" id="cFrase"></p>
+    <div class="rule"></div>
+    <div class="acts" id="acts"></div>
+    <div class="row2" id="row2"></div>
+    <p class="foot" id="foot"></p>
+  </section>
+</main>
+<script src="js/config.js"></script>
+<script src="js/cartao.js"></script>
+</body>
+</html>
